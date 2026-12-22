@@ -3,229 +3,150 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exam Hema | بوابة الامتحانات</title>
-
 <style>
 *{box-sizing:border-box}
-body{
-  margin:0;
-  font-family:Tahoma,Arial,sans-serif;
-  background:#f1f6ff;
-  color:#17345d;
-}
-header{
-  background:linear-gradient(135deg,#0752b5,#1685ed);
-  color:white;
-  text-align:center;
-  padding:30px 15px;
-  border-radius:0 0 28px 28px;
-}
-header h1{margin:0 0 10px;font-size:30px}
-header p{margin:0;color:#e2efff}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f1f6ff;color:#17345d}
+header{background:linear-gradient(135deg,#0752b5,#1685ed);color:white;text-align:center;padding:30px 15px;border-radius:0 0 25px 25px}
+header h1{margin:0 0 10px}
 .container{max-width:850px;margin:25px auto;padding:0 14px}
-.card{
-  background:white;
-  border-radius:18px;
-  padding:22px;
-  margin-bottom:18px;
-  box-shadow:0 5px 20px #174b8512;
-}
+.card{background:white;border-radius:17px;padding:20px;margin-bottom:17px;box-shadow:0 5px 20px #174b8512}
 h2{color:#0752b5;margin-top:0}
-input,select,textarea{
-  width:100%;
-  padding:13px;
-  margin:7px 0 13px;
-  border:1px solid #d4e1f2;
-  border-radius:10px;
-  font-size:15px;
-  background:#fbfdff;
-}
-textarea{min-height:80px;resize:vertical}
-button{
-  border:0;
-  border-radius:10px;
-  padding:13px 18px;
-  background:#0866cc;
-  color:white;
-  font-size:15px;
-  font-weight:bold;
-  cursor:pointer;
-  margin:5px 0;
-}
+input,select,textarea{width:100%;padding:13px;margin:7px 0 13px;border:1px solid #d4e1f2;border-radius:10px;font-size:15px;background:#fbfdff}
+textarea{min-height:80px}
+button{border:0;border-radius:10px;padding:13px 18px;background:#0866cc;color:white;font-size:15px;font-weight:bold;cursor:pointer;margin:5px 0}
 button.secondary{background:#e8f2ff;color:#0752b5}
 button.danger{background:#c03939}
 button:disabled{opacity:.5}
 .hidden{display:none!important}
-.notice{
-  padding:12px;
-  border-radius:10px;
-  background:#edf5ff;
-  margin:10px 0;
-  line-height:1.8;
-}
-.question{
-  border:1px solid #e0eafa;
-  border-radius:13px;
-  padding:15px;
-  margin:13px 0;
-}
-.option{
-  display:block;
-  padding:10px;
-  margin:7px 0;
-  background:#f4f8ff;
-  border-radius:9px;
-  cursor:pointer;
-}
+.notice{padding:12px;border-radius:10px;background:#edf5ff;margin:10px 0;line-height:1.8;white-space:pre-wrap}
+.question{border:1px solid #e0eafa;border-radius:13px;padding:15px;margin:13px 0}
+.option{display:block;padding:10px;margin:7px 0;background:#f4f8ff;border-radius:9px;cursor:pointer}
 .option input{width:auto;margin:0 7px}
 .result-correct{color:#087b45;font-weight:bold}
 .result-wrong{color:#c03939;font-weight:bold}
 footer{text-align:center;padding:25px;color:#66809e}
-.small{font-size:13px;color:#71849b}
 </style>
 </head>
-
 <body>
 
 <header>
-  <h1>📚 Exam Hema</h1>
-  <p>بوابتك الإلكترونية للامتحانات</p>
+<h1>📚 Exam Hema</h1>
+<p>بوابتك الإلكترونية للامتحانات</p>
 </header>
 
 <div class="container">
+<div id="message" class="notice hidden"></div>
 
-  <div id="message" class="notice hidden"></div>
+<section class="card" id="studentLogin">
+<h2>🎓 دخول الطالب</h2>
+<label>اسم الطالب</label>
+<input id="studentName" placeholder="اكتب اسمك بالكامل">
+<label>كود الامتحان</label>
+<input id="studentCode" placeholder="اكتب كود الامتحان">
+<button onclick="studentLogin()">دخول المنصة</button>
+</section>
 
-  <!-- دخول الطالب -->
-  <section class="card" id="studentLogin">
-    <h2>🎓 دخول الطالب</h2>
-    <label>اسم الطالب</label>
-    <input id="studentName" placeholder="اكتب اسمك بالكامل">
+<section class="card hidden" id="studentExams">
+<h2>مرحبًا بك <span id="welcomeName"></span></h2>
+<p>اختر الامتحان الذي تريد أداءه:</p>
+<select id="examSelect"></select>
+<button onclick="startExam()">بدء الامتحان</button>
+<button class="secondary" onclick="studentLogout()">خروج</button>
+</section>
 
-    <label>كود الامتحان</label>
-    <input id="studentCode" placeholder="اكتب كود الامتحان">
+<section class="card hidden" id="examSection">
+<h2 id="examTitle">الامتحان</h2>
+<div id="questionsArea"></div>
+<button id="submitButton" onclick="submitExam()">تسليم الامتحان</button>
+</section>
 
-    <button onclick="studentLogin()">دخول المنصة</button>
-  </section>
+<section class="card hidden" id="resultSection">
+<h2>📊 نتيجة الامتحان</h2>
+<h3 id="scoreText"></h3>
+<div id="answersReview"></div>
+<button onclick="backToExams()">العودة للامتحانات</button>
+</section>
 
-  <!-- اختيار الامتحان -->
-  <section class="card hidden" id="studentExams">
-    <h2>مرحبًا بك <span id="welcomeName"></span></h2>
-    <p>اختر الامتحان الذي تريد أداءه:</p>
-    <select id="examSelect"></select>
-    <button onclick="startExam()">بدء الامتحان</button>
-    <button class="secondary" onclick="studentLogout()">خروج</button>
-  </section>
+<section class="card" id="adminLogin">
+<h2>🔐 دخول الإدارة</h2>
+<input id="adminEmail" type="email" placeholder="البريد الإلكتروني">
+<input id="adminPassword" type="password" placeholder="كلمة المرور">
+<button onclick="adminLogin()">دخول الأدمن</button>
+</section>
 
-  <!-- الامتحان -->
-  <section class="card hidden" id="examSection">
-    <h2 id="examTitle">الامتحان</h2>
-    <div id="questionsArea"></div>
-    <button id="submitButton" onclick="submitExam()">تسليم الامتحان</button>
-  </section>
-
-  <!-- النتيجة -->
-  <section class="card hidden" id="resultSection">
-    <h2>📊 نتيجة الامتحان</h2>
-    <h3 id="scoreText"></h3>
-    <div id="answersReview"></div>
-    <button onclick="backToExams()">العودة للامتحانات</button>
-  </section>
-
-  <!-- دخول الأدمن -->
-  <section class="card" id="adminLogin">
-    <h2>🔐 دخول الإدارة</h2>
-    <input id="adminEmail" type="email" placeholder="البريد الإلكتروني">
-    <input id="adminPassword" type="password" placeholder="كلمة المرور">
-    <button onclick="adminLogin()">دخول الأدمن</button>
-  </section>
-
-  <!-- لوحة الأدمن -->
-  <section class="hidden" id="adminDashboard">
-
-    <div class="card">
-      <h2>لوحة تحكم الأدمن</h2>
-      <p>مرحبًا بك في إدارة Exam Hema</p>
-      <button class="secondary" onclick="loadAdminExams()">عرض الامتحانات</button>
-      <button class="secondary" onclick="loadResults()">عرض النتائج</button>
-      <button class="secondary" onclick="loadVisits()">سجل الزيارات</button>
-      <button class="danger" onclick="adminLogout()">تسجيل الخروج</button>
-    </div>
-
-    <div class="card">
-      <h2>➕ إضافة امتحان جديد</h2>
-      <input id="newExamTitle" placeholder="اسم الامتحان">
-      <input id="newExamLevel" placeholder="الفرقة أو المستوى">
-      <input id="newExamCode" placeholder="كود الامتحان">
-      <input id="newExamDuration" type="number" value="30" min="1" max="300" placeholder="مدة الامتحان بالدقائق">
-      <button onclick="createExam()">حفظ الامتحان</button>
-    </div>
-
-    <div class="card">
-      <h2>📚 الامتحانات الموجودة</h2>
-      <div id="adminExamsList"></div>
-    </div>
-
-    <div class="card">
-      <h2>➕ إضافة سؤال</h2>
-      <label>اختر الامتحان</label>
-      <select id="questionExam"></select>
-
-      <label>نص السؤال</label>
-      <textarea id="questionText" placeholder="اكتب السؤال هنا"></textarea>
-
-      <label>نوع السؤال</label>
-      <select id="questionType" onchange="toggleOptions()">
-        <option value="mcq">اختيار من متعدد</option>
-        <option value="true_false">صح أو خطأ</option>
-      </select>
-
-      <div id="mcqFields">
-        <label>الاختيارات (كل اختيار في سطر)</label>
-        <textarea id="questionOptions" placeholder="A&#10;B&#10;C&#10;D"></textarea>
-      </div>
-
-      <label>الإجابة الصحيحة</label>
-      <input id="correctAnswer" placeholder="اكتب نفس قيمة الاختيار الصحيح">
-
-      <label>درجة السؤال</label>
-      <input id="questionPoints" type="number" value="1" min="1">
-
-      <button onclick="createQuestion()">إضافة السؤال</button>
-    </div>
-
-    <div class="card">
-      <h2>📝 أسئلة الامتحان</h2>
-      <select id="questionsExamSelect" onchange="loadQuestions()"></select>
-      <div id="questionsList"></div>
-    </div>
-
-    <div class="card">
-      <h2>🏆 درجات ومحاولات الطلاب</h2>
-      <div id="resultsList"></div>
-    </div>
-
-    <div class="card">
-      <h2>👥 سجل زيارات المنصة</h2>
-      <div id="visitsList"></div>
-    </div>
-
-  </section>
-
+<section class="hidden" id="adminDashboard">
+<div class="card">
+<h2>لوحة تحكم الأدمن</h2>
+<button class="secondary" onclick="loadAdminExams()">عرض الامتحانات</button>
+<button class="secondary" onclick="loadResults()">عرض النتائج</button>
+<button class="secondary" onclick="loadVisits()">سجل الزيارات</button>
+<button class="danger" onclick="adminLogout()">تسجيل الخروج</button>
 </div>
 
-<footer>
-  Exam Hema © جميع الحقوق محفوظة
-</footer>
+<div class="card">
+<h2>➕ إضافة امتحان جديد</h2>
+<input id="newExamTitle" placeholder="اسم الامتحان">
+<input id="newExamLevel" placeholder="الفرقة أو المستوى">
+<input id="newExamCode" placeholder="كود الامتحان">
+<input id="newExamDuration" type="number" value="30" min="1" placeholder="مدة الامتحان بالدقائق">
+<button onclick="createExam()">حفظ الامتحان</button>
+</div>
+
+<div class="card">
+<h2>📚 الامتحانات الموجودة</h2>
+<div id="adminExamsList"></div>
+</div>
+
+<div class="card">
+<h2>➕ إضافة سؤال</h2>
+<label>اختر الامتحان</label>
+<select id="questionExam"></select>
+<label>نص السؤال</label>
+<textarea id="questionText" placeholder="اكتب السؤال هنا"></textarea>
+<label>نوع السؤال</label>
+<select id="questionType" onchange="toggleOptions()">
+<option value="mcq">اختيار من متعدد</option>
+<option value="true_false">صح أو خطأ</option>
+</select>
+<div id="mcqFields">
+<label>الاختيارات (كل اختيار في سطر)</label>
+<textarea id="questionOptions" placeholder="A&#10;B&#10;C&#10;D"></textarea>
+</div>
+<label>الإجابة الصحيحة</label>
+<input id="correctAnswer" placeholder="اكتب نفس قيمة الاختيار الصحيح">
+<label>درجة السؤال</label>
+<input id="questionPoints" type="number" value="1" min="1">
+<button onclick="createQuestion()">إضافة السؤال</button>
+</div>
+
+<div class="card">
+<h2>📝 أسئلة الامتحان</h2>
+<select id="questionsExamSelect" onchange="loadQuestions()"></select>
+<div id="questionsList"></div>
+</div>
+
+<div class="card">
+<h2>🏆 درجات ومحاولات الطلاب</h2>
+<div id="resultsList"></div>
+</div>
+
+<div class="card">
+<h2>👥 سجل زيارات المنصة</h2>
+<div id="visitsList"></div>
+</div>
+</section>
+</div>
+
+<footer>Exam Hema © جميع الحقوق محفوظة</footer>
 
 <script>
-/* إعدادات المشروع */
-const SUPABASE_URL =
-  "https://xjfxyyyfpikgbdlzqtzd.supabase.co";
+"use strict";
 
-const SUPABASE_ANON_KEY =
-  "ضع_anon_public_key_هنا";
+/* إعدادات Supabase */
+const SUPABASE_URL = "https://xjfxyyyfpikgbdlzqtzd.supabase.co";
+const SUPABASE_ANON_KEY = "ضع_anon_public_key_هنا";
 
 /* بيانات الجلسة */
 let student = null;
@@ -234,35 +155,59 @@ let currentAttempt = null;
 let currentQuestions = [];
 let adminToken = null;
 
-/* طلبات الاتصال */
+/* التأكد من أن قيمة الـ Header لا تحتوي أحرفًا غير مسموحة */
+function safeHeader(value, name) {
+  const text = String(value ?? "").trim();
+
+  if (!text || /[^\x20-\x7E]/.test(text)) {
+    throw new Error(
+      "مفتاح الاتصال أو رمز الدخول غير صحيح. راجع مفتاح Supabase."
+    );
+  }
+
+  return text;
+}
+
+/* الاتصال بالدوال */
 async function api(functionName, body, token = null) {
-  const headers = {
-    "Content-Type": "application/json",
-    "apikey": SUPABASE_ANON_KEY,
-    "Authorization": "Bearer " + (token || SUPABASE_ANON_KEY)
-  };
+  const key = safeHeader(SUPABASE_ANON_KEY, "apikey");
+
+  const headers = new Headers();
+  headers.set("Content-Type", "application/json");
+  headers.set("apikey", key);
+  headers.set(
+    "Authorization",
+    "Bearer " + safeHeader(token || key, "Authorization")
+  );
 
   const response = await fetch(
     SUPABASE_URL + "/functions/v1/" + functionName,
     {
       method: "POST",
-      headers,
+      headers: headers,
       body: JSON.stringify(body)
     }
   );
 
-  const data = await response.json();
+  const text = await response.text();
+  let data = {};
+
+  try {
+    data = text ? JSON.parse(text) : {};
+  } catch {
+    throw new Error("استجابة غير مفهومة من الخادم");
+  }
 
   if (!response.ok) {
-    throw new Error(data.error || "حدث خطأ في الاتصال");
+    throw new Error(data.error || data.message || "حدث خطأ في الاتصال");
   }
 
   return data;
 }
 
-function showMessage(text) {
+function showMessage(message) {
   const box = document.getElementById("message");
-  box.textContent = text;
+  box.textContent = message;
   box.classList.remove("hidden");
   window.scrollTo({top:0,behavior:"smooth"});
 }
@@ -297,7 +242,8 @@ async function studentLogin() {
   const code = document.getElementById("studentCode").value.trim();
 
   if (!name || !code) {
-    return showMessage("اكتب اسم الطالب وكود الامتحان");
+    showMessage("اكتب اسم الطالب وكود الامتحان");
+    return;
   }
 
   try {
@@ -309,8 +255,10 @@ async function studentLogin() {
     student = data.student;
     exams = data.exams || [];
 
+    if (!student) throw new Error("لم يتم إرجاع بيانات الطالب");
+
     document.getElementById("welcomeName").textContent =
-      student.full_name;
+      student.full_name || name;
 
     const select = document.getElementById("examSelect");
     select.innerHTML = "";
@@ -322,10 +270,14 @@ async function studentLogin() {
       select.appendChild(option);
     });
 
+    if (!exams.length) {
+      showMessage("تم تسجيل الدخول، لكن لا توجد امتحانات متاحة بهذا الكود.");
+      return;
+    }
+
     hide("studentLogin");
     hide("adminLogin");
     show("studentExams");
-
     showMessage("تم تسجيل الدخول بنجاح");
 
   } catch (error) {
@@ -338,8 +290,10 @@ async function startExam() {
   hideMessage();
 
   const examId = document.getElementById("examSelect").value;
-
-  if (!examId) return showMessage("لا يوجد امتحان متاح");
+  if (!examId) {
+    showMessage("لا يوجد امتحان متاح");
+    return;
+  }
 
   try {
     const data = await api("start-exam", {
@@ -347,18 +301,19 @@ async function startExam() {
       exam_id: examId
     });
 
-    currentAttempt = data.attempt.id;
+    currentAttempt = data.attempt?.id;
     currentQuestions = data.questions || [];
 
+    if (!currentAttempt) throw new Error("لم يتم إنشاء محاولة الامتحان");
     if (!currentQuestions.length) {
-      return showMessage("هذا الامتحان لا يحتوي على أسئلة حتى الآن");
+      showMessage("هذا الامتحان لا يحتوي على أسئلة حتى الآن");
+      return;
     }
 
     document.getElementById("examTitle").textContent =
-      data.exam.title;
+      data.exam?.title || "الامتحان";
 
     renderQuestions();
-
     hide("studentExams");
     show("examSection");
 
@@ -373,10 +328,12 @@ function renderQuestions() {
   area.innerHTML = "";
 
   currentQuestions.forEach((q, index) => {
-    let html = `
-      <div class="question">
-        <h3>${index + 1}. ${escapeHTML(q.question_text)}</h3>
-    `;
+    const box = document.createElement("div");
+    box.className = "question";
+
+    const heading = document.createElement("h3");
+    heading.textContent = (index + 1) + ". " + q.question_text;
+    box.appendChild(heading);
 
     let options = q.options;
 
@@ -390,42 +347,40 @@ function renderQuestions() {
     }
 
     if (Array.isArray(options)) {
-      options.forEach((option, i) => {
-        const value = typeof option === "object"
-          ? option.id
-          : option;
+      options.forEach(option => {
+        const value = typeof option === "object" ? option.id : option;
+        const label = typeof option === "object" ? option.text : option;
 
-        const label = typeof option === "object"
-          ? option.text
-          : option;
+        const row = document.createElement("label");
+        row.className = "option";
 
-        html += `
-          <label class="option">
-            <input type="radio"
-              name="answer_${q.id}"
-              value="${escapeHTML(value)}">
-            ${escapeHTML(label)}
-          </label>
-        `;
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "answer_" + q.id;
+        radio.value = String(value);
+
+        row.appendChild(radio);
+        row.appendChild(document.createTextNode(" " + String(label)));
+        box.appendChild(row);
       });
     }
 
-    html += "</div>";
-    area.innerHTML += html;
+    area.appendChild(box);
   });
 }
 
 /* تسليم الامتحان */
 async function submitExam() {
   if (!currentAttempt) {
-    return showMessage("لا توجد محاولة امتحان مفتوحة");
+    showMessage("لا توجد محاولة امتحان مفتوحة");
+    return;
   }
 
   if (!confirm("هل تريد تسليم الامتحان؟")) return;
 
   const answers = currentQuestions.map(q => {
     const selected = document.querySelector(
-      `input[name="answer_${q.id}"]:checked`
+      'input[name="answer_' + q.id + '"]:checked'
     );
 
     return {
@@ -440,7 +395,7 @@ async function submitExam() {
   try {
     const data = await api("submit-exam", {
       attempt_id: currentAttempt,
-      answers
+      answers: answers
     });
 
     document.getElementById("scoreText").textContent =
@@ -450,20 +405,29 @@ async function submitExam() {
     review.innerHTML = "";
 
     (data.details || []).forEach((item, index) => {
-      review.innerHTML += `
-        <div class="question">
-          <h3>${index + 1}. ${escapeHTML(item.question_text)}</h3>
-          <p>إجابتك: ${escapeHTML(item.student_answer || "لم تتم الإجابة")}</p>
-          <p>الإجابة الصحيحة: ${escapeHTML(item.correct_answer)}</p>
-          <p class="${item.is_correct ? "result-correct" : "result-wrong"}">
-            ${item.is_correct ? "إجابة صحيحة ✓" : "إجابة غير صحيحة"}
-          </p>
-        </div>
-      `;
+      const box = document.createElement("div");
+      box.className = "question";
+
+      const title = document.createElement("h3");
+      title.textContent = (index + 1) + ". " + item.question_text;
+
+      const studentAnswer = document.createElement("p");
+      studentAnswer.textContent =
+        "إجابتك: " + (item.student_answer || "لم تتم الإجابة");
+
+      const correctAnswer = document.createElement("p");
+      correctAnswer.textContent =
+        "الإجابة الصحيحة: " + item.correct_answer;
+
+      const status = document.createElement("p");
+      status.className = item.is_correct ? "result-correct" : "result-wrong";
+      status.textContent = item.is_correct ? "إجابة صحيحة ✓" : "إجابة غير صحيحة";
+
+      box.append(title, studentAnswer, correctAnswer, status);
+      review.appendChild(box);
     });
 
     currentAttempt = null;
-
     hide("examSection");
     show("resultSection");
 
@@ -482,6 +446,9 @@ function backToExams() {
 function studentLogout() {
   student = null;
   exams = [];
+  currentAttempt = null;
+  currentQuestions = [];
+
   hide("studentExams");
   hide("examSection");
   hide("resultSection");
@@ -496,8 +463,17 @@ async function adminLogin() {
   const email = document.getElementById("adminEmail").value.trim();
   const password = document.getElementById("adminPassword").value;
 
+  if (!email || !password) {
+    showMessage("اكتب البريد الإلكتروني وكلمة المرور");
+    return;
+  }
+
   try {
-    const data = await api("admin-login", {email,password});
+    const data = await api("admin-login", {email, password});
+
+    if (!data.access_token) {
+      throw new Error("لم يتم استلام رمز دخول الأدمن");
+    }
 
     adminToken = data.access_token;
 
@@ -506,7 +482,6 @@ async function adminLogin() {
     show("adminDashboard");
 
     await loadAdminExams();
-
     showMessage("تم دخول الأدمن بنجاح");
 
   } catch (error) {
@@ -524,11 +499,7 @@ function adminLogout() {
 /* تحميل الامتحانات */
 async function loadAdminExams() {
   try {
-    const data = await api(
-      "admin-exams",
-      {action:"list"},
-      adminToken
-    );
+    const data = await api("admin-exams", {action:"list"}, adminToken);
 
     const list = document.getElementById("adminExamsList");
     const selectors = [
@@ -537,23 +508,22 @@ async function loadAdminExams() {
     ];
 
     list.innerHTML = "";
-    selectors.forEach(s => s.innerHTML = "");
+    selectors.forEach(select => select.innerHTML = "");
 
     (data.exams || []).forEach(exam => {
-      list.innerHTML += `
-        <div class="question">
-          <b>${escapeHTML(exam.title)}</b>
-          <p>المستوى: ${escapeHTML(exam.level)}</p>
-          <p>المدة: ${exam.duration_minutes} دقيقة</p>
-          <p>${exam.is_active ? "متاح" : "غير نشط"}</p>
-        </div>
-      `;
+      const box = document.createElement("div");
+      box.className = "question";
+      box.textContent =
+        exam.title + " | " + exam.level + " | " +
+        exam.duration_minutes + " دقيقة | " +
+        (exam.is_active ? "متاح" : "غير نشط");
+      list.appendChild(box);
 
-      selectors.forEach(s => {
+      selectors.forEach(select => {
         const option = document.createElement("option");
         option.value = exam.id;
         option.textContent = exam.title;
-        s.appendChild(option);
+        select.appendChild(option);
       });
     });
 
@@ -566,13 +536,16 @@ async function loadAdminExams() {
 async function createExam() {
   const body = {
     action:"create",
-    title:document.getElementById("newExamTitle").value,
-    level:document.getElementById("newExamLevel").value,
-    exam_code:document.getElementById("newExamCode").value,
-    duration_minutes:Number(
-      document.getElementById("newExamDuration").value
-    )
+    title:document.getElementById("newExamTitle").value.trim(),
+    level:document.getElementById("newExamLevel").value.trim(),
+    exam_code:document.getElementById("newExamCode").value.trim(),
+    duration_minutes:Number(document.getElementById("newExamDuration").value)
   };
+
+  if (!body.title || !body.level || !body.exam_code) {
+    showMessage("أكمل بيانات الامتحان");
+    return;
+  }
 
   try {
     await api("admin-exams", body, adminToken);
@@ -603,16 +576,20 @@ async function createQuestion() {
   const body = {
     action:"create",
     exam_id:document.getElementById("questionExam").value,
-    question_text:document.getElementById("questionText").value,
+    question_text:document.getElementById("questionText").value.trim(),
     question_type:type,
-    options,
-    correct_answer:document.getElementById("correctAnswer").value,
+    options:options,
+    correct_answer:document.getElementById("correctAnswer").value.trim(),
     points:Number(document.getElementById("questionPoints").value)
   };
 
+  if (!body.exam_id || !body.question_text || !body.correct_answer) {
+    showMessage("أكمل بيانات السؤال والإجابة الصحيحة");
+    return;
+  }
+
   try {
     await api("admin-questions", body, adminToken);
-
     showMessage("تمت إضافة السؤال بنجاح");
 
     document.getElementById("questionText").value = "";
@@ -641,17 +618,23 @@ async function loadQuestions() {
     const list = document.getElementById("questionsList");
     list.innerHTML = "";
 
-    (data.questions || []).forEach((q,index) => {
-      list.innerHTML += `
-        <div class="question">
-          <b>${index + 1}. ${escapeHTML(q.question_text)}</b>
-          <p>الدرجة: ${q.points}</p>
-          <button class="danger"
-            onclick="deleteQuestion('${q.id}')">
-            حذف السؤال
-          </button>
-        </div>
-      `;
+    (data.questions || []).forEach((q, index) => {
+      const box = document.createElement("div");
+      box.className = "question";
+
+      const title = document.createElement("b");
+      title.textContent = (index + 1) + ". " + q.question_text;
+
+      const points = document.createElement("p");
+      points.textContent = "الدرجة: " + q.points;
+
+      const button = document.createElement("button");
+      button.className = "danger";
+      button.textContent = "حذف السؤال";
+      button.onclick = () => deleteQuestion(q.id);
+
+      box.append(title, points, button);
+      list.appendChild(box);
     });
 
   } catch (error) {
@@ -691,15 +674,13 @@ async function loadResults() {
     list.innerHTML = "";
 
     (data.attempts || []).forEach(a => {
-      list.innerHTML += `
-        <div class="question">
-          <b>${escapeHTML(a.student_name)}</b>
-          <p>الدرجة: ${a.score} من ${a.total_points}</p>
-          <p>الحالة: ${escapeHTML(a.status)}</p>
-          <p>بدأ: ${escapeHTML(a.started_at)}</p>
-          <p>سلّم: ${escapeHTML(a.submitted_at || "لم يسلّم بعد")}</p>
-        </div>
-      `;
+      const box = document.createElement("div");
+      box.className = "question";
+      box.textContent =
+        "الطالب: " + a.student_name +
+        " | الدرجة: " + a.score + " من " + a.total_points +
+        " | الحالة: " + a.status;
+      list.appendChild(box);
     });
 
     if (!data.attempts?.length) {
@@ -724,13 +705,13 @@ async function loadVisits() {
     list.innerHTML = "";
 
     (data.visits || []).forEach(v => {
-      list.innerHTML += `
-        <div class="question">
-          <b>${escapeHTML(v.student_name)}</b>
-          <p>الحدث: ${escapeHTML(v.event_type)}</p>
-          <p>التاريخ: ${escapeHTML(v.visited_at)}</p>
-        </div>
-      `;
+      const box = document.createElement("div");
+      box.className = "question";
+      box.textContent =
+        "الطالب: " + v.student_name +
+        " | الحدث: " + v.event_type +
+        " | التاريخ: " + v.visited_at;
+      list.appendChild(box);
     });
 
     if (!data.visits?.length) {
@@ -742,6 +723,5 @@ async function loadVisits() {
   }
 }
 </script>
-
 </body>
 </html>
