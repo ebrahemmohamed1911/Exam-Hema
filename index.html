@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Exam Hema | مبادئ الاقتصاد</title>
+<title>Exam Hema | English</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f1f6ff;color:#17345d}
@@ -29,6 +30,7 @@ button:disabled{opacity:.5}
 footer{text-align:center;padding:25px;color:#66809e}
 </style>
 </head>
+
 <body>
 
 <header>
@@ -42,28 +44,46 @@ footer{text-align:center;padding:25px;color:#66809e}
 
 <section class="card" id="loginSection">
 <h2>🎓 دخول الطالب</h2>
+
 <label>اسم الطالب</label>
 <input id="studentName" placeholder="اكتب اسمك بالكامل">
+
 <label>كود الامتحان</label>
 <input id="studentCode" type="text" placeholder="اكتب كود الامتحان">
+
 <button id="loginButton" onclick="studentLogin()">دخول الامتحان</button>
 </section>
 
 <section class="card hidden" id="examSection">
-<h2 id="examTitle">امتحان مبادئ الاقتصاد</h2>
+
+<h2 id="examTitle">امتحان اللغة الإنجليزية</h2>
+
 <p id="studentWelcome"></p>
-<p id="questionCounter">عدد الأسئلة: 307</p>
-<div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+<p id="questionCounter">عدد الأسئلة: 145</p>
+
+<div class="progress">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
 <div id="questionsArea"></div>
+
 <button id="submitButton" onclick="submitExam()">تسليم الامتحان</button>
+
 </section>
 
 <section class="card hidden" id="resultSection">
+
 <h2>📊 نتيجة الامتحان</h2>
+
 <h3 id="scoreText"></h3>
+
 <p id="percentageText"></p>
+
 <div id="answersReview"></div>
+
 <button onclick="location.reload()">إنهاء الامتحان</button>
+
 </section>
 
 </div>
@@ -74,8 +94,11 @@ footer{text-align:center;padding:25px;color:#66809e}
 "use strict";
 
 const EXAM_CODE = "2027";
+
 const EXAM_FILE =
-"https://raw.githubusercontent.com/ebrahemmohamed1911/Exam-Hema/main/economics_exam.json";
+"https://raw.githubusercontent.com/ebrahemmohamed1911/Exam-Hema/main/english_exam.json";
+
+const EXPECTED_QUESTIONS = 145;
 
 let examData = null;
 let currentQuestions = [];
@@ -83,78 +106,117 @@ let studentName = "";
 let submitted = false;
 
 function showMessage(message){
+
   const box = document.getElementById("message");
+
   box.textContent = message;
+
   box.classList.remove("hidden");
+
   window.scrollTo({top:0,behavior:"smooth"});
+
 }
 
 function hideMessage(){
+
   document.getElementById("message").classList.add("hidden");
+
 }
 
 function normalize(value){
+
   return String(value ?? "")
     .trim()
     .replace(/\s+/g," ")
     .replace(/[أإآ]/g,"ا")
     .toLowerCase();
+
 }
 
 async function studentLogin(){
+
   hideMessage();
 
-  studentName = document.getElementById("studentName").value.trim();
-  const code = document.getElementById("studentCode").value.trim();
+  studentName =
+    document.getElementById("studentName").value.trim();
+
+  const code =
+    document.getElementById("studentCode").value.trim();
 
   if(!studentName || !code){
+
     showMessage("من فضلك اكتب اسمك وكود الامتحان.");
+
     return;
+
   }
 
   if(code !== EXAM_CODE){
+
     showMessage("كود الامتحان غير صحيح.");
+
     return;
+
   }
 
   const button = document.getElementById("loginButton");
+
   button.disabled = true;
+
   button.textContent = "جارٍ تحميل الامتحان...";
 
   try{
-    const response = await fetch(EXAM_FILE,{cache:"no-store"});
+
+    const response = await fetch(EXAM_FILE,{
+      cache:"no-store"
+    });
 
     if(!response.ok){
+
       throw new Error("تعذر تحميل ملف الامتحان من GitHub.");
+
     }
 
     examData = await response.json();
 
-    if(!examData.sections || !Array.isArray(examData.sections)){
+    if(!examData.sections ||
+       !Array.isArray(examData.sections)){
+
       throw new Error("تنسيق ملف الامتحان غير صحيح.");
+
     }
 
     currentQuestions = [];
 
-    examData.sections.forEach((section, sectionIndex)=>{
+    examData.sections.forEach((section,sectionIndex)=>{
+
       (section.questions || []).forEach((question,index)=>{
+
         currentQuestions.push({
+
           ...question,
+
           id:"q_"+sectionIndex+"_"+index,
+
           sectionTitle:section.title
+
         });
+
       });
+
     });
 
-    if(currentQuestions.length !== 307){
+    if(currentQuestions.length !== EXPECTED_QUESTIONS){
+
       throw new Error(
-        "عدد الأسئلة في الملف غير مطابق. العدد الحالي: "+
+        "عدد الأسئلة غير مطابق. العدد الحالي: "+
         currentQuestions.length
       );
+
     }
 
     document.getElementById("examTitle").textContent =
-      examData.title || "امتحان مبادئ الاقتصاد";
+      "امتحان اللغة الإنجليزية";
 
     document.getElementById("studentWelcome").textContent =
       "بالتوفيق يا "+studentName;
@@ -165,55 +227,86 @@ async function studentLogin(){
     renderQuestions();
 
     document.getElementById("loginSection").classList.add("hidden");
+
     document.getElementById("examSection").classList.remove("hidden");
 
     hideMessage();
+
     window.scrollTo({top:0,behavior:"smooth"});
 
   }catch(error){
+
     showMessage(error.message || "حدث خطأ أثناء تحميل الامتحان.");
+
   }finally{
+
     button.disabled = false;
+
     button.textContent = "دخول الامتحان";
+
   }
+
 }
 
 function renderQuestions(){
+
   const area = document.getElementById("questionsArea");
+
   area.innerHTML = "";
 
   let lastSection = "";
 
   currentQuestions.forEach((q,index)=>{
+
     if(q.sectionTitle !== lastSection){
+
       lastSection = q.sectionTitle;
 
       const sectionHeading = document.createElement("h3");
+
       sectionHeading.className = "section-title";
+
       sectionHeading.textContent = lastSection;
+
       area.appendChild(sectionHeading);
+
     }
 
     const box = document.createElement("div");
+
     box.className = "question";
 
     const heading = document.createElement("h3");
+
     heading.textContent =
       (index+1)+". "+q.question_text;
+
     box.appendChild(heading);
 
     let options = q.options || [];
 
     if(typeof options === "string"){
-      try{options = JSON.parse(options)}
-      catch{options = []}
+
+      try{
+
+        options = JSON.parse(options);
+
+      }catch{
+
+        options = [];
+
+      }
+
     }
 
     if(q.question_type === "true_false"){
-      options = ["صح","خطأ"];
+
+      options = ["True","False"];
+
     }
 
-    options.forEach((option,optionIndex)=>{
+    options.forEach((option)=>{
+
       const value =
         typeof option === "object" ? option.id : option;
 
@@ -221,34 +314,45 @@ function renderQuestions(){
         typeof option === "object" ? option.text : option;
 
       const label = document.createElement("label");
+
       label.className = "option";
 
       const radio = document.createElement("input");
+
       radio.type = "radio";
+
       radio.name = q.id;
+
       radio.value = String(value);
 
       radio.addEventListener("change",updateProgress);
 
       label.appendChild(radio);
+
       label.appendChild(
         document.createTextNode(" "+labelText)
       );
 
       box.appendChild(label);
+
     });
 
     area.appendChild(box);
+
   });
 
   updateProgress();
+
 }
 
 function updateProgress(){
+
   const answered = currentQuestions.filter(q=>
+
     document.querySelector(
       'input[name="'+q.id+'"]:checked'
     )
+
   ).length;
 
   const percent =
@@ -262,101 +366,143 @@ function updateProgress(){
   document.getElementById("questionCounter").textContent =
     "تمت الإجابة عن "+answered+
     " من "+currentQuestions.length+" سؤال";
+
 }
 
 function getCorrectAnswer(q){
+
   return String(q.correct_answer ?? "").trim();
+
 }
 
 function isCorrect(q,answer){
+
   if(!answer) return false;
 
   const correct = normalize(getCorrectAnswer(q));
+
   const selected = normalize(answer);
 
   if(correct === selected) return true;
 
   if(q.question_type === "true_false"){
-    const trueWords = ["صح","صحيح","true","✓"];
-    const falseWords = ["خطا","خاطئ","false","×"];
+
+    const trueWords = [
+      "صح","صحيح","true","✓"
+    ];
+
+    const falseWords = [
+      "خطا","خاطئ","false","×"
+    ];
 
     if(trueWords.includes(correct)){
+
       return trueWords.includes(selected);
+
     }
 
     if(falseWords.includes(correct)){
+
       return falseWords.includes(selected);
+
     }
+
   }
 
   return false;
+
 }
 
 function submitExam(){
+
   if(submitted) return;
 
   const unanswered = currentQuestions.filter(q=>
+
     !document.querySelector(
       'input[name="'+q.id+'"]:checked'
     )
+
   ).length;
 
   if(unanswered > 0){
+
     if(!confirm(
       "لم تجب عن "+unanswered+
       " سؤال. هل تريد تسليم الامتحان؟"
     )){
+
       return;
+
     }
+
   }else{
+
     if(!confirm("هل أنت متأكد من تسليم الامتحان؟")){
+
       return;
+
     }
+
   }
 
   submitted = true;
 
   let score = 0;
+
   const review = document.getElementById("answersReview");
+
   review.innerHTML = "";
 
   currentQuestions.forEach((q,index)=>{
+
     const selected = document.querySelector(
       'input[name="'+q.id+'"]:checked'
     );
 
     const studentAnswer = selected ? selected.value : "";
+
     const correctAnswer = getCorrectAnswer(q);
+
     const correct = isCorrect(q,studentAnswer);
 
     if(correct) score++;
 
     const box = document.createElement("div");
+
     box.className = "question";
 
     const title = document.createElement("h3");
+
     title.textContent =
       (index+1)+". "+q.question_text;
 
     const yourAnswer = document.createElement("p");
+
     yourAnswer.textContent =
       "إجابتك: "+(studentAnswer || "لم تتم الإجابة");
 
     const answer = document.createElement("p");
+
     answer.textContent =
       "الإجابة الصحيحة: "+correctAnswer;
 
     const status = document.createElement("p");
+
     status.className =
       correct ? "result-correct" : "result-wrong";
+
     status.textContent =
       correct ? "إجابة صحيحة ✓" : "إجابة غير صحيحة";
 
     box.append(title,yourAnswer,answer,status);
+
     review.appendChild(box);
+
   });
 
   const total = currentQuestions.length;
+
   const percentage = (score/total*100).toFixed(1);
 
   document.getElementById("scoreText").textContent =
@@ -366,10 +512,13 @@ function submitExam(){
     "النسبة المئوية: "+percentage+"%";
 
   document.getElementById("examSection").classList.add("hidden");
+
   document.getElementById("resultSection").classList.remove("hidden");
 
   window.scrollTo({top:0,behavior:"smooth"});
+
 }
+
 </script>
 
 </body>
