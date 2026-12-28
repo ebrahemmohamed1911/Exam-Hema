@@ -1,0 +1,1637 @@
+{
+  "title": "English (1) – First Level – All Departments",
+  "sections": [
+    {
+      "title": "Part 1: Choose the correct answer",
+      "question_type": "mcq",
+      "questions": [
+        {
+          "number": 1,
+          "question_text": "AIDA stands for Attention, Interest, Desire, ……..",
+          "question_type": "mcq",
+          "options": [
+            "Attitude",
+            "attachment",
+            "Action",
+            "attack"
+          ],
+          "correct_answer": "Action"
+        },
+        {
+          "number": 2,
+          "question_text": "Company specializing in producing and placing advertisements for clients.",
+          "question_type": "mcq",
+          "options": [
+            "Wedding agency",
+            "Computer company",
+            "Advertising agency",
+            "electrical company"
+          ],
+          "correct_answer": "Advertising agency"
+        },
+        {
+          "number": 3,
+          "question_text": "paid advertisement on radio or TV.",
+          "question_type": "mcq",
+          "options": [
+            "commercial",
+            "stable",
+            "industrial",
+            "manufactured"
+          ],
+          "correct_answer": "commercial"
+        },
+        {
+          "number": 4,
+          "question_text": "The British equivalent of billboard (American) is…",
+          "question_type": "mcq",
+          "options": [
+            "report",
+            "description",
+            "target",
+            "hoarding"
+          ],
+          "correct_answer": "hoarding"
+        },
+        {
+          "number": 5,
+          "question_text": "What are the most common reasons for business writing?",
+          "question_type": "mcq",
+          "options": [
+            "to persuade",
+            "to act",
+            "to play",
+            "to enjoy"
+          ],
+          "correct_answer": "to persuade"
+        },
+        {
+          "number": 6,
+          "question_text": "What are the most common reasons for business writing?",
+          "question_type": "mcq",
+          "options": [
+            "to search",
+            "to play",
+            "to inform",
+            "to enjoy"
+          ],
+          "correct_answer": "to inform"
+        },
+        {
+          "number": 7,
+          "question_text": "We may need business writing to….",
+          "question_type": "mcq",
+          "options": [
+            "act",
+            "request",
+            "play",
+            "enjoy"
+          ],
+          "correct_answer": "request"
+        },
+        {
+          "number": 8,
+          "question_text": "We may need business writing ….",
+          "question_type": "mcq",
+          "options": [
+            "to act",
+            "to carry out",
+            "to enjoy",
+            "to write specifications"
+          ],
+          "correct_answer": "to write specifications"
+        },
+        {
+          "number": 9,
+          "question_text": "Before you start your job application,…………...",
+          "question_type": "mcq",
+          "options": [
+            "study your homework carefully",
+            "study the job description carefully",
+            "study the project carefully",
+            "none of the above"
+          ],
+          "correct_answer": "study the job description carefully"
+        },
+        {
+          "number": 10,
+          "question_text": "Find a good time to fill in your form. Do not apply in a …….",
+          "question_type": "mcq",
+          "options": [
+            "carefully",
+            "hurry",
+            "concisely",
+            "accurately"
+          ],
+          "correct_answer": "hurry"
+        },
+        {
+          "number": 11,
+          "question_text": "…….is one of good pieces of advice you should follow while you are completing any job application form.",
+          "question_type": "mcq",
+          "options": [
+            "redundancy",
+            "Misspelling",
+            "Correct Spelling",
+            "error"
+          ],
+          "correct_answer": "Correct Spelling"
+        },
+        {
+          "number": 12,
+          "question_text": "Money paid to a bank for the bank’s services",
+          "question_type": "mcq",
+          "options": [
+            "balance",
+            "bank charges",
+            "Bill",
+            "summary"
+          ],
+          "correct_answer": "bank charges"
+        },
+        {
+          "number": 13,
+          "question_text": "Book containing detachable checks",
+          "question_type": "mcq",
+          "options": [
+            "Workbook",
+            "Notebook",
+            "Checkbook",
+            "Homework"
+          ],
+          "correct_answer": "Checkbook"
+        },
+        {
+          "number": 14,
+          "question_text": "A plastic card issued by a bank that allows the holder to purchase goods and services on credit.",
+          "question_type": "mcq",
+          "options": [
+            "Credit card",
+            "Poster",
+            "Board",
+            "Check"
+          ],
+          "correct_answer": "Credit card"
+        },
+        {
+          "number": 15,
+          "question_text": "Money paid for the use of money lent.",
+          "question_type": "mcq",
+          "options": [
+            "Fees",
+            "Interest",
+            "Subscription",
+            "Partnership"
+          ],
+          "correct_answer": "Interest"
+        },
+        {
+          "number": 16,
+          "question_text": "Money lent by a bank.",
+          "question_type": "mcq",
+          "options": [
+            "Capital",
+            "Property",
+            "Funds",
+            "Loan"
+          ],
+          "correct_answer": "Loan"
+        },
+        {
+          "number": 17,
+          "question_text": "A record of transactions in a bank account.",
+          "question_type": "mcq",
+          "options": [
+            "Statement",
+            "Story",
+            "Play",
+            "Essay"
+          ],
+          "correct_answer": "Statement"
+        },
+        {
+          "number": 18,
+          "question_text": "A Curriculum Vitae is also known as……",
+          "question_type": "mcq",
+          "options": [
+            "Note",
+            "Letter",
+            "Résumé",
+            "Post"
+          ],
+          "correct_answer": "Résumé"
+        },
+        {
+          "number": 19,
+          "question_text": "Curriculum Vitae (CV) is Latin but resume is…",
+          "question_type": "mcq",
+          "options": [
+            "French",
+            "Italian",
+            "American",
+            "British"
+          ],
+          "correct_answer": "French"
+        },
+        {
+          "number": 20,
+          "question_text": "…… is an item of Name and Contact Details.",
+          "question_type": "mcq",
+          "options": [
+            "Sport",
+            "Faculty",
+            "Full Name",
+            "University"
+          ],
+          "correct_answer": "Full Name"
+        },
+        {
+          "number": 21,
+          "question_text": "Your CV Profile is a concise……...",
+          "question_type": "mcq",
+          "options": [
+            "summary of you.",
+            "essay of you.",
+            "letter of you.",
+            "story of you."
+          ],
+          "correct_answer": "summary of you."
+        },
+        {
+          "number": 22,
+          "question_text": "In your CV employment history, you should start with your…...",
+          "question_type": "mcq",
+          "options": [
+            "oldest job.",
+            "most recent job.",
+            "most recent interest.",
+            "oldest interest."
+          ],
+          "correct_answer": "most recent job."
+        },
+        {
+          "number": 23,
+          "question_text": "In your CV Education and Training section, you should state the results you achieved and…….",
+          "question_type": "mcq",
+          "options": [
+            "hide the date.",
+            "give the balance.",
+            "give the date.",
+            "give the reason."
+          ],
+          "correct_answer": "give the date."
+        },
+        {
+          "number": 24,
+          "question_text": "In your CV referees section, give the name and………. of each referee.",
+          "question_type": "mcq",
+          "options": [
+            "books",
+            "title",
+            "researches",
+            "achievements"
+          ],
+          "correct_answer": "title"
+        },
+        {
+          "number": 25,
+          "question_text": "Department responsible for administering a company’s financial affairs",
+          "question_type": "mcq",
+          "options": [
+            "sales Dept",
+            "marketing Dept",
+            "purchasing Dept",
+            "Accounts Dept"
+          ],
+          "correct_answer": "Accounts Dept"
+        },
+        {
+          "number": 26,
+          "question_text": "A.G.M. Stands for Annual General ………….",
+          "question_type": "mcq",
+          "options": [
+            "motion",
+            "manner",
+            "meeting",
+            "movement"
+          ],
+          "correct_answer": "meeting"
+        },
+        {
+          "number": 27,
+          "question_text": "A group of people chosen to establish policy for and direct or control a company.",
+          "question_type": "mcq",
+          "options": [
+            "Team",
+            "board of directors",
+            "employees",
+            "clerk"
+          ],
+          "correct_answer": "board of directors"
+        },
+        {
+          "number": 28,
+          "question_text": "A company’s main office or center of control",
+          "question_type": "mcq",
+          "options": [
+            "Store",
+            "Club",
+            "headquarters",
+            "Reception"
+          ],
+          "correct_answer": "headquarters"
+        },
+        {
+          "number": 29,
+          "question_text": "A department responsible for Research and Development",
+          "question_type": "mcq",
+          "options": [
+            "Sales Dept",
+            "R & D Department",
+            "purchasing Dept",
+            "Accounts Dept"
+          ],
+          "correct_answer": "R & D Department"
+        },
+        {
+          "number": 30,
+          "question_text": "What is B2B?",
+          "question_type": "mcq",
+          "options": [
+            "Being too Busy",
+            "A rock band",
+            "Business to Customer",
+            "Business to Business"
+          ],
+          "correct_answer": "Business to Business"
+        },
+        {
+          "number": 31,
+          "question_text": "What is B2C?",
+          "question_type": "mcq",
+          "options": [
+            "A Star Wars character",
+            "Being too Careful",
+            "Business to Business",
+            "Business to Customer"
+          ],
+          "correct_answer": "Business to Customer"
+        },
+        {
+          "number": 32,
+          "question_text": "What do B2B and B2C have in common?",
+          "question_type": "mcq",
+          "options": [
+            "They both involve a company selling products or services",
+            "They like strawberries",
+            "The Business model is the same",
+            "The Marketing Strategy is the same"
+          ],
+          "correct_answer": "They both involve a company selling products or services"
+        },
+        {
+          "number": 33,
+          "question_text": "If a farmer creates a shop and sells strawberries to passing customers, his Business model is ___?",
+          "question_type": "mcq",
+          "options": [
+            "Farming",
+            "B2C",
+            "B2B",
+            "Selling Services"
+          ],
+          "correct_answer": "B2C"
+        },
+        {
+          "number": 34,
+          "question_text": "If a farmer sold his crop of strawberries to a Supermarket, his Business model would be ____?",
+          "question_type": "mcq",
+          "options": [
+            "Selling Services",
+            "B2B",
+            "Farming",
+            "B2C"
+          ],
+          "correct_answer": "B2B"
+        },
+        {
+          "number": 35,
+          "question_text": "I ……………….. a construction company.",
+          "question_type": "mcq",
+          "options": [
+            "work on",
+            "work for",
+            "work off",
+            "work then"
+          ],
+          "correct_answer": "work for"
+        },
+        {
+          "number": 36,
+          "question_text": "I ………… this problem to solve it.",
+          "question_type": "mcq",
+          "options": [
+            "work at",
+            "work in",
+            "work over",
+            "work on"
+          ],
+          "correct_answer": "work on"
+        },
+        {
+          "number": 37,
+          "question_text": "I'm ……………… security.",
+          "question_type": "mcq",
+          "options": [
+            "responsible at",
+            "responsible off",
+            "responsible for",
+            "responsible on"
+          ],
+          "correct_answer": "responsible for"
+        },
+        {
+          "number": 38,
+          "question_text": "I have to go to work now. I am late. This means …..",
+          "question_type": "mcq",
+          "options": [
+            "to have a job",
+            "without a job",
+            "leave for work",
+            "to arrive at work"
+          ],
+          "correct_answer": "leave for work"
+        },
+        {
+          "number": 39,
+          "question_text": "Which sentence is correct?",
+          "question_type": "mcq",
+          "options": [
+            "She go to work every day.",
+            "She goes to work every day.",
+            "She going to work every day.",
+            "She gone to work every day."
+          ],
+          "correct_answer": "She goes to work every day."
+        },
+        {
+          "number": 40,
+          "question_text": "the person or persons forming one side of an agreement",
+          "question_type": "mcq",
+          "options": [
+            "class",
+            "category",
+            "party",
+            "level"
+          ],
+          "correct_answer": "party"
+        },
+        {
+          "number": 41,
+          "question_text": "giving formal assurance means….",
+          "question_type": "mcq",
+          "options": [
+            "paper",
+            "proposal",
+            "mail",
+            "warrant"
+          ],
+          "correct_answer": "warrant"
+        },
+        {
+          "number": 42,
+          "question_text": "Which of these is NOT listed as a benefit of meetings?",
+          "question_type": "mcq",
+          "options": [
+            "Innovation",
+            "Connecting with people",
+            "Sharing ideas",
+            "Free coffee"
+          ],
+          "correct_answer": "Free coffee"
+        },
+        {
+          "number": 43,
+          "question_text": "What is the advantage of only allowing meetings on one day a week?",
+          "question_type": "mcq",
+          "options": [
+            "Innovation and Creativity",
+            "Having more meetings",
+            "Solving issues without needing a meeting",
+            "Shorter meeting times"
+          ],
+          "correct_answer": "Solving issues without needing a meeting"
+        },
+        {
+          "number": 44,
+          "question_text": "What time ___ the train leave?",
+          "question_type": "mcq",
+          "options": [
+            "do",
+            "does",
+            "is",
+            "have"
+          ],
+          "correct_answer": "does"
+        },
+        {
+          "number": 45,
+          "question_text": "The meeting ……at 8 O’clock.",
+          "question_type": "mcq",
+          "options": [
+            "Begin",
+            "Begins",
+            "Have begun",
+            "Were begun"
+          ],
+          "correct_answer": "Begins"
+        },
+        {
+          "number": 46,
+          "question_text": "The manager ………. me on my way home last night.",
+          "question_type": "mcq",
+          "options": [
+            "Was call",
+            "Called",
+            "Calls",
+            "Calling"
+          ],
+          "correct_answer": "Called"
+        },
+        {
+          "number": 47,
+          "question_text": "Ali did not ………… last weekend.",
+          "question_type": "mcq",
+          "options": [
+            "Work",
+            "Worked",
+            "Works",
+            "working"
+          ],
+          "correct_answer": "Work"
+        },
+        {
+          "number": 48,
+          "question_text": "I ………. English yesterday.",
+          "question_type": "mcq",
+          "options": [
+            "Studies",
+            "Study",
+            "Studied",
+            "Studying"
+          ],
+          "correct_answer": "Studied"
+        },
+        {
+          "number": 49,
+          "question_text": "The opening of our new branch ……… last night.",
+          "question_type": "mcq",
+          "options": [
+            "Is",
+            "Are",
+            "Was",
+            "were"
+          ],
+          "correct_answer": "Was"
+        },
+        {
+          "number": 50,
+          "question_text": "Did he …… to the company?",
+          "question_type": "mcq",
+          "options": [
+            "Went",
+            "Go",
+            "Going",
+            "Is going"
+          ],
+          "correct_answer": "Go"
+        },
+        {
+          "number": 51,
+          "question_text": "Eng. Mohamed did not …………. the project.",
+          "question_type": "mcq",
+          "options": [
+            "Finished",
+            "Finishing",
+            "Finish",
+            "Is finishing"
+          ],
+          "correct_answer": "Finish"
+        },
+        {
+          "number": 52,
+          "question_text": "list of goods and shipping instructions",
+          "question_type": "mcq",
+          "options": [
+            "invoice",
+            "bill of lading",
+            "note",
+            "contract"
+          ],
+          "correct_answer": "bill of lading"
+        },
+        {
+          "number": 53,
+          "question_text": "c. & f. is an abbreviation of ………..",
+          "question_type": "mcq",
+          "options": [
+            "cash & freight",
+            "cost & freight",
+            "cargo & friction",
+            "cost & friction"
+          ],
+          "correct_answer": "cost & freight"
+        },
+        {
+          "number": 54,
+          "question_text": "Goods or products that are being transported or shipped",
+          "question_type": "mcq",
+          "options": [
+            "Canoe",
+            "Cargo",
+            "Ship",
+            "Dinghy"
+          ],
+          "correct_answer": "Cargo"
+        },
+        {
+          "number": 55,
+          "question_text": "Government tax or duty on imported goods",
+          "question_type": "mcq",
+          "options": [
+            "Customs",
+            "Customers",
+            "Consumers",
+            "clients"
+          ],
+          "correct_answer": "Customs"
+        },
+        {
+          "number": 56,
+          "question_text": "A solid, artificial landing place for (un)loading ships",
+          "question_type": "mcq",
+          "options": [
+            "column",
+            "quay",
+            "line",
+            "row"
+          ],
+          "correct_answer": "quay"
+        },
+        {
+          "number": 57,
+          "question_text": "A person acting for or representing a ship or ships at a port.",
+          "question_type": "mcq",
+          "options": [
+            "Employer",
+            "Shipping agent",
+            "Client",
+            "Customs"
+          ],
+          "correct_answer": "Shipping agent"
+        },
+        {
+          "number": 58,
+          "question_text": "What are professional general emails?",
+          "question_type": "mcq",
+          "options": [
+            "Unimportant emails sent by a company's president.",
+            "Emails sent to your friends.",
+            "Carefully worded and concise messages about any company subject.",
+            "None of the above."
+          ],
+          "correct_answer": "Carefully worded and concise messages about any company subject."
+        },
+        {
+          "number": 59,
+          "question_text": "What are professional response emails?",
+          "question_type": "mcq",
+          "options": [
+            "Emails sent to ask a question",
+            "Emails sent for fun.",
+            "Courteous and useful messages sent to a person or organization that sent an initial message",
+            "2 and 3"
+          ],
+          "correct_answer": "Courteous and useful messages sent to a person or organization that sent an initial message"
+        },
+        {
+          "number": 60,
+          "question_text": "An oral examination of an applicant for a job.",
+          "question_type": "mcq",
+          "options": [
+            "Invitation",
+            "Interview",
+            "Conference",
+            "Lecture"
+          ],
+          "correct_answer": "Interview"
+        },
+        {
+          "number": 61,
+          "question_text": "Perk is an abbreviation of….",
+          "question_type": "mcq",
+          "options": [
+            "perkiness",
+            "perceptive",
+            "perception",
+            "perquisite"
+          ],
+          "correct_answer": "perquisite"
+        },
+        {
+          "number": 62,
+          "question_text": "advancement in rank or position",
+          "question_type": "mcq",
+          "options": [
+            "Promotion",
+            "Fire",
+            "Dismiss",
+            "Exception"
+          ],
+          "correct_answer": "Promotion"
+        },
+        {
+          "number": 63,
+          "question_text": "…. means to look for and employ personnel.",
+          "question_type": "mcq",
+          "options": [
+            "Fire",
+            "Recruit",
+            "Break",
+            "Cut out"
+          ],
+          "correct_answer": "Recruit"
+        },
+        {
+          "number": 64,
+          "question_text": "….means to give up a job.",
+          "question_type": "mcq",
+          "options": [
+            "Hire",
+            "Volunteer",
+            "Resign",
+            "join up"
+          ],
+          "correct_answer": "Resign"
+        },
+        {
+          "number": 65,
+          "question_text": "What is defined as a fixed, regular payment that an employee receives monthly from an employer?",
+          "question_type": "mcq",
+          "options": [
+            "Perk",
+            "Bonus",
+            "Salary",
+            "Notice"
+          ],
+          "correct_answer": "Salary"
+        },
+        {
+          "number": 66,
+          "question_text": "Which manager is specifically responsible for recruitment, training, and the welfare of personnel?",
+          "question_type": "mcq",
+          "options": [
+            "Financial Auditor",
+            "IT Systems Administrator",
+            "Operations Lead",
+            "Personnel Officer"
+          ],
+          "correct_answer": "Personnel Officer"
+        },
+        {
+          "number": 67,
+          "question_text": "Before the interview you should ……….",
+          "question_type": "mcq",
+          "options": [
+            "Research the Company",
+            "Travel abroad",
+            "Have a vacation",
+            "Make a declaration"
+          ],
+          "correct_answer": "Research the Company"
+        },
+        {
+          "number": 68,
+          "question_text": "you can practice interviews through writing down a list of possible ……………that you think may be asked.",
+          "question_type": "mcq",
+          "options": [
+            "Questions",
+            "Products",
+            "Equipment",
+            "tools"
+          ],
+          "correct_answer": "Questions"
+        },
+        {
+          "number": 69,
+          "question_text": "Try to arrive at the interview location a little……...",
+          "question_type": "mcq",
+          "options": [
+            "Late",
+            "Early",
+            "Recent",
+            "None of the above."
+          ],
+          "correct_answer": "Early"
+        },
+        {
+          "number": 70,
+          "question_text": "During the interview, a smile denotes…...",
+          "question_type": "mcq",
+          "options": [
+            "shyness",
+            "shame",
+            "self-confidence",
+            "ignorance"
+          ],
+          "correct_answer": "self-confidence"
+        },
+        {
+          "number": 71,
+          "question_text": "During the Interview, Make your answer concise and……..",
+          "question_type": "mcq",
+          "options": [
+            "Out of the point",
+            "to the point",
+            "long",
+            "detailed"
+          ],
+          "correct_answer": "to the point"
+        },
+        {
+          "number": 72,
+          "question_text": "One of Common interview questions",
+          "question_type": "mcq",
+          "options": [
+            "what do you want eat?",
+            "Tell me about yourself and your qualifications",
+            "tell me about your favorite movie",
+            "do you like ice cream"
+          ],
+          "correct_answer": "Tell me about yourself and your qualifications"
+        },
+        {
+          "number": 73,
+          "question_text": "What is your salary range expectation? This question is…..",
+          "question_type": "mcq",
+          "options": [
+            "one of the common exam questions",
+            "one of the common friendship questions",
+            "one of the common interview questions",
+            "none of the previous"
+          ],
+          "correct_answer": "one of the common interview questions"
+        },
+        {
+          "number": 74,
+          "question_text": "What is recommended as an excellent place to begin researching a company before an interview?",
+          "question_type": "mcq",
+          "options": [
+            "Local newspaper archives",
+            "The company's website",
+            "Social media review pages",
+            "Employment agency forums"
+          ],
+          "correct_answer": "The company's website"
+        },
+        {
+          "number": 75,
+          "question_text": "According to the interview guidelines, how should a candidate handle stress or change?",
+          "question_type": "mcq",
+          "options": [
+            "By ignoring short- term action items completely.",
+            "By focusing on the whole picture first and breaking projects into smaller tasks.",
+            "By requesting immediate reduction in job duties.",
+            "By completing long-term tasks before defining final goals."
+          ],
+          "correct_answer": "By focusing on the whole picture first and breaking projects into smaller tasks."
+        },
+        {
+          "number": 76,
+          "question_text": "Which greeting is most appropriate in a formal business email?",
+          "question_type": "mcq",
+          "options": [
+            "Hey there",
+            "Hi buddy",
+            "Dear Mr. Ahmed,",
+            "What’s up?"
+          ],
+          "correct_answer": "Dear Mr. Ahmed,"
+        },
+        {
+          "number": 77,
+          "question_text": "What should a formal business email usually begin with?",
+          "question_type": "mcq",
+          "options": [
+            "A joke",
+            "A greeting",
+            "An attachment",
+            "A signature"
+          ],
+          "correct_answer": "A greeting"
+        },
+        {
+          "number": 78,
+          "question_text": "Which closing is suitable for a formal email?",
+          "question_type": "mcq",
+          "options": [
+            "See ya",
+            "Cheers",
+            "Bye",
+            "Yours sincerely,"
+          ],
+          "correct_answer": "Yours sincerely,"
+        },
+        {
+          "number": 79,
+          "question_text": "What is the purpose of the email body?",
+          "question_type": "mcq",
+          "options": [
+            "To clearly explain the message",
+            "To show emotions",
+            "To advertise jokes",
+            "To repeat the subject"
+          ],
+          "correct_answer": "To clearly explain the message"
+        },
+        {
+          "number": 80,
+          "question_text": "The British equivalent of lawyer is........",
+          "question_type": "mcq",
+          "options": [
+            "Judge",
+            "Customs",
+            "Consumer",
+            "Attorney"
+          ],
+          "correct_answer": "Attorney"
+        },
+        {
+          "number": 81,
+          "question_text": "Information presented to a court to prove or support a point in question",
+          "question_type": "mcq",
+          "options": [
+            "Evidence",
+            "Form",
+            "Letter",
+            "essay"
+          ],
+          "correct_answer": "Evidence"
+        },
+        {
+          "number": 82,
+          "question_text": "A public official with authority to hear and decide cases in a court of law.",
+          "question_type": "mcq",
+          "options": [
+            "Lawyer",
+            "Attorney",
+            "Barrister",
+            "Judge"
+          ],
+          "correct_answer": "Judge"
+        },
+        {
+          "number": 83,
+          "question_text": "The two countries agreed to a temporary …....... to stop fighting and allow aid in.",
+          "question_type": "mcq",
+          "options": [
+            "Ceasefire",
+            "Sanctions",
+            "Trade War",
+            "Populism"
+          ],
+          "correct_answer": "Ceasefire"
+        },
+        {
+          "number": 84,
+          "question_text": "Rising prices and tariffs between the two nations led to a major …........",
+          "question_type": "mcq",
+          "options": [
+            "Humanitarian Crisis",
+            "Coalition Government",
+            "Trade War",
+            "Geopolitics"
+          ],
+          "correct_answer": "Trade War"
+        },
+        {
+          "number": 85,
+          "question_text": "The president announced a national …............ to let citizens vote on constitutional changes.",
+          "question_type": "mcq",
+          "options": [
+            "Authoritarianism",
+            "Referendum",
+            "Scandal",
+            "Resolution"
+          ],
+          "correct_answer": "Referendum"
+        }
+      ]
+    },
+    {
+      "title": "Part 2: True / False",
+      "question_type": "true_false",
+      "questions": [
+        {
+          "number": 1,
+          "question_text": "Poster is a large sheet of paper, usually illustrated, used as advertisement.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 2,
+          "question_text": "A billboard' is defined as a signboard usually used outdoors for advertising posters, known as a hoarding in the UK.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 3,
+          "question_text": "Prime time' refers to the hours on radio and TV with the smallest audience, especially during morning hours.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 4,
+          "question_text": "We may need business writing to write reports with recommendations.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 5,
+          "question_text": "We may write Business Letters to entertain.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 6,
+          "question_text": "Forget everything you say in your application form.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 7,
+          "question_text": "When you apply for a job, use formal language to create the right impression.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 8,
+          "question_text": "Get all the information you need ready before you start your job application form.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 9,
+          "question_text": "Balance is the difference between credits and debits in an account.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 10,
+          "question_text": "Branch is the central office of a bank.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 11,
+          "question_text": "Credit is money in a bank or sum added to a bank.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 12,
+          "question_text": "Current account is a sum deducted from a bank account, as for a cheque.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 13,
+          "question_text": "Payee is a person to whom money is paid.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 14,
+          "question_text": "Your CV profile is usually a maximum of about 50-70 words.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 15,
+          "question_text": "In your CV employment history, you should include your job title.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 16,
+          "question_text": "In your CV Education and Training section, you should list your qualifications with the oldest coming first.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 17,
+          "question_text": "If you actually play a sport, make this clear in your CV Interests, Achievements and Hobbies section.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 18,
+          "question_text": "In your CV referees section, include their home address.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 19,
+          "question_text": "Chairman is a person who heads a Board of Directors.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 20,
+          "question_text": "Marketing dept is a department responsible for physical creation of product.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 21,
+          "question_text": "According to B2C business model, the Business sells directly to the public at high prices.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 22,
+          "question_text": "According to B2B business model, the Business sells their services to another Business.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 23,
+          "question_text": "Selling via the B2C model generates more money per item for the strawberry farmer, but requires a lot of his time.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 24,
+          "question_text": "The B2B model requires heavy consumer advertising and brand recognition to attract individual buyers.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 25,
+          "question_text": "She is out of work. So, I want to help her.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 26,
+          "question_text": "I have to go to work today because I am so sick.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 27,
+          "question_text": "The phrase \"in work\" means to have a job.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 28,
+          "question_text": "Agreement is an arrangement between two or more people.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 29,
+          "question_text": "Contract is a trial at court between two private parties.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 30,
+          "question_text": "The short forms of the negative are commonly used in speech and informal writing.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 31,
+          "question_text": "The manager approves the budget every quarter.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 32,
+          "question_text": "The assistant prepared the documents now.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 33,
+          "question_text": "The company opens new branches every year.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 34,
+          "question_text": "Certificate of origin is a document that shows where goods come from.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 35,
+          "question_text": "Container is small bag to hold goods for transport.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 36,
+          "question_text": "Declare means to make a statement of taxable goods.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 37,
+          "question_text": "Packing list is a document that is sent with students.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 38,
+          "question_text": "Pro forma invoice is an invoice or request for payment sent in advance of goods supplied.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 39,
+          "question_text": "Professional response emails should be composed angrily.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 40,
+          "question_text": "Retire is to leave employment, especially because of age.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 41,
+          "question_text": "Personnel Officer is a rank responsible for store.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 42,
+          "question_text": "Employer is a person or firm who employs people.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 43,
+          "question_text": "\"Dismiss\" means to remove or discharge an employee from employment.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 44,
+          "question_text": "Before the interview you should find out what the dress code is for the company.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 45,
+          "question_text": "Speak with assurance. This indicates shyness.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 46,
+          "question_text": "Never, ever say anything negative about your present or previous employers.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 47,
+          "question_text": "Visual impressions are not important.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 48,
+          "question_text": "Lie when asked about something you haven't done.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 49,
+          "question_text": "Candidates should aim to arrive at the interview location a little late to show they have a busy schedule.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 50,
+          "question_text": "A formal business email should have a clear subject line.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 51,
+          "question_text": "Using emojis is acceptable in formal business emails.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 52,
+          "question_text": "“Best regards” is an appropriate closing for a formal email.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 53,
+          "question_text": "Barrister is a lawyer who pleads before a superior court.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 54,
+          "question_text": "Case is a statement of the facts in a trial.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 55,
+          "question_text": "Guilty means responsible for wrong.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 56,
+          "question_text": "Plead means to defend a law case.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 57,
+          "question_text": "A ceasefire is a permanent end to all conflicts between countries.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        },
+        {
+          "number": 58,
+          "question_text": "Sanctions are measures taken to pressure a country to change its behavior.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 59,
+          "question_text": "Mediation involves a third party helping resolve a conflict.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "True"
+        },
+        {
+          "number": 60,
+          "question_text": "A coalition government forms when a single party has a clear majority.",
+          "question_type": "true_false",
+          "options": [
+            "True",
+            "False"
+          ],
+          "correct_answer": "False"
+        }
+      ]
+    }
+  ]
+}
